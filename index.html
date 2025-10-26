@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaddi Narender - Data Analyst &amp; Python Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">VADDI NARENDER</div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="particle" style="--i: 1"></div>
+            <div class="particle" style="--i: 2"></div>
+            <div class="particle" style="--i: 3"></div>
+            <div class="particle" style="--i: 4"></div>
+            <div class="particle" style="--i: 5"></div>
+            <div class="particle" style="--i: 6"></div>
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+            <h1 class="hero-name">VADDI NARENDER</h1>
+            <div class="hero-tagline">
+                <span id="typingText"></span>
+                <span class="cursor">|</span>
+            </div>
+            <p class="hero-subtitle">Transforming Data into Actionable Insights</p>
+            <p class="hero-location">📍 Mahabubabad, Telangana</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <span class="btn-text">View Projects</span>
+                    <span class="btn-icon">→</span>
+                </a>
+                <button class="btn btn-secondary" id="downloadResumeBtn">
+                    <span class="btn-text">Download Resume</span>
+                    <span class="btn-icon">⬇</span>
+                </button>
+            </div>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/vaddi-narender-b7756a271" target="_blank" class="social-icon" aria-label="LinkedIn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="mailto:narendervaddi621@gmail.com" class="social-icon" aria-label="Email">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                </a>
+                <a href="tel:+917702238337" class="social-icon" aria-label="Phone">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                </a>
+            </div>
+            </div>
+            
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <h2 class="section-title fade-in">About Me</h2>
+            <div class="about-content">
+                <!-- About Image with Animations -->
+                <div class="about-image-container slide-left">
+                    <!-- Animated Gradient Blob Background -->
+                    <div class="about-blob-bg"></div>
+                    
+                    <!-- Glowing Rings -->
+                    <div class="glow-ring ring-1"></div>
+                    <div class="glow-ring ring-2"></div>
+                    <div class="glow-ring ring-3"></div>
+                    
+                    <!-- Floating Geometric Shapes -->
+                    <div class="float-shape shape-circle-1"></div>
+                    <div class="float-shape shape-circle-2"></div>
+                    <div class="float-shape shape-triangle"></div>
+                    <div class="float-shape shape-diamond-1"></div>
+                    <div class="float-shape shape-diamond-2"></div>
+                    
+                    <!-- Image with Rotating Border -->
+                    <div class="about-image-wrapper">
+                        <img src="Narender1.png" alt="Vaddi Narender - Professional Photo" class="about-image">
+                    </div>
+                </div>
+                <div class="about-text slide-right">
+                    <p class="about-summary">
+                        Enthusiastic and detail-oriented Computer Science Engineering fresher with a strong foundation in software development and data analysis. Skilled in working with modern technologies to build reliable applications and interpret data for actionable insights. Eager to apply technical knowledge, learn new tools, and contribute to impactful, data-driven projects.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-card slide-up">
+                            <div class="highlight-icon">🎓</div>
+                            <h4>B.Tech CSE Graduate</h4>
+                            <p>8.1 CGPA</p>
+                        </div>
+                        <div class="highlight-card slide-up">
+                            <div class="highlight-icon">💼</div>
+                            <h4>Data Analyst Intern</h4>
+                            <p>at Aivariant</p>
+                        </div>
+                        <div class="highlight-card slide-up">
+                            <div class="highlight-icon">🚀</div>
+                            <h4>Python &amp; Power BI</h4>
+                            <p>Expert</p>
+                        </div>
+                        <div class="highlight-card slide-up">
+                            <div class="highlight-icon">📊</div>
+                            <h4>3+ Projects</h4>
+                            <p>Completed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <h2 class="section-title fade-in">Technical Expertise</h2>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category fade-in">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Python</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Technologies -->
+                <div class="skill-category fade-in">
+                    <h3 class="category-title">Web Technologies</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">HTML</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">CSS</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">React</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="80"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data & Analytics Tools -->
+                <div class="skill-category fade-in">
+                    <h3 class="category-title">Data &amp; Analytics Tools</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Power BI</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Tableau</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Excel</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">SQL</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-category fade-in">
+                    <h3 class="category-title">Soft Skills</h3>
+                    <div class="soft-skills">
+                        <span class="soft-skill-tag">Analytical Thinking</span>
+                        <span class="soft-skill-tag">Problem Solving</span>
+                        <span class="soft-skill-tag">Team Collaboration</span>
+                        <span class="soft-skill-tag">Communication</span>
+                        <span class="soft-skill-tag">Time Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <h2 class="section-title fade-in">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card project-blue slide-up">
+                    <div class="project-icon">📊</div>
+                    <h3 class="project-title">E-Commerce Sales Analysis Dashboard</h3>
+                    <p class="project-description">
+                        Designed an interactive Power BI dashboard to analyze e-commerce sales data from 2016–2018. Visualized key KPIs such as total orders, revenue, customer count using bar, donut, and line charts. Implemented filters for year-wise insights and identified top-performing products and states by revenue.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Power BI</span>
+                        <span class="tech-tag">Data Visualization</span>
+                        <span class="tech-tag">DAX</span>
+                        <span class="tech-tag">Data Cleaning</span>
+                        <span class="tech-tag">Excel</span>
+                    </div>
+                    <button class="btn-project">
+                        <span class="btn-text">View Details</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card project-purple slide-up">
+                    <div class="project-icon">📈</div>
+                    <h3 class="project-title">Super Store Sales Dashboard Analysis</h3>
+                    <p class="project-description">
+                        Developed an interactive sales dashboard using a large Super Store dataset, focusing on profit trends, state/city-wise performance, and product/category analysis. Utilized advanced Excel features (pivot tables, charts, slicers) to visualize shipment modes, segment profitability, and key business insights.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Excel</span>
+                        <span class="tech-tag">Data Analysis</span>
+                        <span class="tech-tag">Pivot Tables</span>
+                        <span class="tech-tag">Data Visualization</span>
+                        <span class="tech-tag">Charts</span>
+                    </div>
+                    <button class="btn-project">
+                        <span class="btn-text">View Details</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card project-cyan slide-up">
+                    <div class="project-icon">🎓</div>
+                    <h3 class="project-title">Exam Pro Mock Test System</h3>
+                    <p class="project-description">
+                        Developed a web-based platform for mock tests aimed at students and coaching institutes. Designed with scalability and user-friendly UI.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">VS Code</span>
+                    </div>
+                    <button class="btn-project">
+                        <span class="btn-text">View Details</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience-section" id="experience">
+        <div class="container">
+            <h2 class="section-title fade-in">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item slide-left">
+                    <div class="timeline-icon">💼</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Data Analyst Intern</h3>
+                        <h4 class="timeline-company">Aivariant</h4>
+                        <p class="timeline-duration">July 13 - October 13, 2025</p>
+                    </div>
+                </div>
+                <div class="timeline-item slide-right">
+                    <div class="timeline-icon">💻</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Python Developer Intern</h3>
+                        <h4 class="timeline-company">Inno Byte Services</h4>
+                        <p class="timeline-duration">Nov 25 – Dec 25, 2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education-section" id="education">
+        <div class="container">
+            <h2 class="section-title fade-in">Academic Background</h2>
+            <div class="education-grid">
+                <div class="education-card slide-up">
+                    <div class="education-icon">🎓</div>
+                    <h3 class="education-degree">Bachelor of Technology in Computer Science Engineering</h3>
+                    <p class="education-institution">Chaitanya (Deemed to be University), Warangal</p>
+                    <p class="education-duration">2021 - 2025</p>
+                    <p class="education-cgpa">CGPA: 8.1/10</p>
+                </div>
+                <div class="education-card slide-up">
+                    <div class="education-icon">🏫</div>
+                    <h3 class="education-degree">Intermediate</h3>
+                    <p class="education-institution">Narayana Junior College, Hyderabad</p>
+                    <p class="education-duration">2019 - 2021</p>
+                </div>
+                <div class="education-card slide-up">
+                    <div class="education-icon">📚</div>
+                    <h3 class="education-degree">Secondary School Certificate</h3>
+                    <p class="education-institution">Z P High School, Alair, Mahabubabad</p>
+                    <p class="education-duration">2018 - 2019</p>
+                    <p class="education-cgpa">CGPA: 8.7/10</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section certifications-section" id="certifications">
+        <div class="container">
+            <h2 class="section-title fade-in">Certifications &amp; Achievements</h2>
+            <div class="certifications-grid">
+                <div class="certification-badge slide-up">
+                    <div class="badge-icon">🤖</div>
+                    <h4 class="certification-title">Generative AI Professional Certified</h4>
+                    <p class="certification-issuer">Oracle</p>
+                    <p class="certification-date">September 1, 2025</p>
+                </div>
+                <div class="certification-badge slide-up">
+                    <div class="badge-icon">🗄️</div>
+                    <h4 class="certification-title">SQL for Data Science Certification</h4>
+                    <p class="certification-issuer">Simplilearn</p>
+                    <p class="certification-date">September 3, 2025</p>
+                </div>
+                <div class="certification-badge slide-up">
+                    <div class="badge-icon">🏆</div>
+                    <h4 class="certification-title">Data Analyst Course Completion</h4>
+                    <p class="certification-issuer">Excelr</p>
+                    <p class="certification-date">September 9, 2025</p>
+                </div>
+                <div class="certification-badge slide-up">
+                    <div class="badge-icon">🐍</div>
+                    <h4 class="certification-title">Python Certification</h4>
+                    <p class="certification-issuer">IBM</p>
+                    <p class="certification-date">June 12, 2022</p>
+                </div>
+                <div class="certification-badge slide-up">
+                    <div class="badge-icon">📊</div>
+                    <h4 class="certification-title">Introduction to Data Analytics</h4>
+                    <p class="certification-issuer">Simplilearn</p>
+                    <p class="certification-date">July 25, 2025</p>
+                </div>
+                <div class="certification-badge slide-up">
+                    <div class="badge-icon">🔍</div>
+                    <h4 class="certification-title">Deloitte Job Simulation</h4>
+                    <p class="certification-issuer">Deloitte - Data Analysis &amp; Forensic Technology</p>
+                    <p class="certification-date">June 2, 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strengths Section -->
+    <section class="section strengths-section" id="strengths">
+        <div class="container">
+            <h2 class="section-title fade-in">Core Strengths</h2>
+            <div class="strengths-grid">
+                <div class="strength-card slide-up">
+                    <div class="strength-icon">⚡</div>
+                    <h3 class="strength-title">Fast Learner</h3>
+                    <p class="strength-description">Ability to adapt to new technologies quickly</p>
+                </div>
+                <div class="strength-card slide-up">
+                    <div class="strength-icon">🧠</div>
+                    <h3 class="strength-title">Analytical Mindset</h3>
+                    <p class="strength-description">Strong analytical mindset for solving complex problems</p>
+                </div>
+                <div class="strength-card slide-up">
+                    <div class="strength-icon">🎯</div>
+                    <h3 class="strength-title">Multi-tasking Expert</h3>
+                    <p class="strength-description">Strong ability to manage multiple tasks efficiently</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Let's Connect!</h2>
+            <p class="contact-intro fade-in">Open to data analytics opportunities and collaborations</p>
+            <div class="contact-grid">
+                <a href="mailto:narendervaddi621@gmail.com" class="contact-card slide-up">
+                    <div class="contact-icon">✉️</div>
+                    <h4>Email</h4>
+                    <p>narendervaddi621@gmail.com</p>
+                </a>
+                <a href="tel:+917702238337" class="contact-card slide-up">
+                    <div class="contact-icon">📱</div>
+                    <h4>Phone</h4>
+                    <p>+91 7702238337</p>
+                </a>
+                <a href="https://www.linkedin.com/in/vaddi-narender-b7756a271" target="_blank" class="contact-card slide-up">
+                    <div class="contact-icon">💼</div>
+                    <h4>LinkedIn</h4>
+                    <p>Connect with me</p>
+                </a>
+                <div class="contact-card slide-up">
+                    <div class="contact-icon">📍</div>
+                    <h4>Location</h4>
+                    <a href="https://www.google.com/maps/dir/17.4400655,78.3783129/narasimhulagudem+mahabubabad" target="_blank" class="contact-card">
+                    <p> Narasimhulagudem <br> Mahabubabad, Telangana</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">© 2025 Vaddi Narender. All rights reserved.</p>
+            <p class="footer-tagline">Built with passion for data and design</p>
+            <button class="back-to-top" id="backToTop" aria-label="Back to top">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="18 15 12 9 6 15"></polyline>
+                </svg>
+            </button>
+        </div>
+    </footer>
+
+    <!-- Ripple Effect Container -->
+    <div class="ripple-container" id="rippleContainer"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
